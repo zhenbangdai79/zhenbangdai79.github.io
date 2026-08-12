@@ -1,8 +1,8 @@
 /* People page. memberGroup is one of: postdocs, graduates, undergraduates. */
 window.siteData.people = [
   {
-    name: "Zhenbang Dai", role: "Principal Investigator", initials: "ZD", bio: "Assistant Professor of Physics · University of Houston",
-    image: "assets/images/people/Zhenbang_Dai.jpg", imageAlt: "portrait for Zhenbang Dai"
+    name: "Zhenbang Dai", role: "Principal Investigator", initials: "ZD", bio: "Incoming Assistant Professor of Physics (Jan 2027) · University of Houston",
+    image: "assets/images/people/Zhenbang_Dai.JPG", imageAlt: "portrait for Zhenbang Dai"
   },
   {
     name: "It could be you", role: "Postdoctoral Researcher", memberGroup: "postdocs", initials: "D", bio: "Research interests to be added.",

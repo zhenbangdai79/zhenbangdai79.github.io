@@ -3,5 +3,5 @@ window.siteData = {
   groupName: "Zhenbang Dai Research Group",
   shortName: "Dai Group",
   department: "Department of Physics · University of Houston",
-  scholarUrl: "https://scholar.google.com/"
+  scholarUrl: "https://scholar.google.com/citations?user=zZ-TrksAAAAJ&hl=en"
 };
