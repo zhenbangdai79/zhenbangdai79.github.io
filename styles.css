@@ -55,6 +55,8 @@ body[data-page="openings"] .button-light:hover { color: var(--ink); background: 
 .news-link { display: inline-block; margin-top: .8rem; }
 .inline-email { border-bottom: 1px solid currentColor; }
 .inline-email:hover { color: var(--mint); }
+.person-contact { margin-top: 1rem; font-size: .9rem !important; }
+.person-cv { margin-top: .35rem !important; font-size: .9rem !important; }
 
 .resource-groups { display: grid; gap: 3.5rem; }
 .resource-group-heading { color: var(--paper); font: 600 clamp(1.7rem, 2.5vw, 2.4rem)/1.1 var(--serif); margin: 0 0 1rem; }

@@ -95,6 +95,25 @@
     }
     const details = make("div");
     details.append(make("h3", "", text(person.name)), make("p", "person-role", text(person.role)), make("p", "", text(person.bio)));
+    if (person.emails?.length) {
+      const contact = make("p", "person-contact");
+      person.emails.forEach((email, index) => {
+        if (index) contact.append(document.createElement("br"));
+        const link = make("a", "inline-email", text(email));
+        link.href = `mailto:${email}`;
+        contact.append(link);
+      });
+      details.append(contact);
+    }
+    if (person.cv) {
+      const cv = make("p", "person-cv");
+      const link = make("a", "inline-email", text(person.cv.label));
+      link.href = person.cv.file;
+      link.target = "_blank";
+      link.rel = "noreferrer";
+      cv.append(link);
+      details.append(cv);
+    }
     article.append(details);
     if (isPi && piProfile) piProfile.append(article);
     if (!isPi && memberGrids.has(person.memberGroup)) memberGrids.get(person.memberGroup).append(article);
