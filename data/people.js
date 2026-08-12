@@ -2,7 +2,7 @@
 window.siteData.people = [
   {
     name: "Zhenbang Dai", role: "Principal Investigator", initials: "ZD", bio: "Incoming Assistant Professor of Physics (Jan 2027) · University of Houston",
-    image: "assets/images/people/Zhenbang_Dai.JPG", imageAlt: "portrait for Zhenbang Dai"
+    image: "assets/images/people/zhenbang_dai.jpg", imageAlt: "portrait for Zhenbang Dai"
   },
   {
     name: "It could be you", role: "Postdoctoral Researcher", memberGroup: "postdocs", initials: "D", bio: "Research interests to be added.",
