@@ -2,18 +2,18 @@
 window.siteData.people = [
   {
     name: "Zhenbang Dai", role: "Principal Investigator", initials: "ZD", bio: "Incoming Assistant Professor of Physics (Jan 2027) · University of Houston",
-    image: "assets/images/people/zhenbang_dai.jpg", imageAlt: "portrait for Zhenbang Dai"
+    image: "./assets/images/people/Zhenbang_Dai.JPG", imageAlt: "portrait for Zhenbang Dai"
   },
   {
     name: "It could be you", role: "Postdoctoral Researcher", memberGroup: "postdocs", initials: "D", bio: "Research interests to be added.",
-    image: "assets/images/people/generic_person.png", imageAlt: "Illustrative placeholder portrait for David"
+    image: "./assets/images/people/generic_person.png", imageAlt: "Illustrative placeholder portrait for David"
   },
   {
     name: "It could be you", role: "Graduate Student", memberGroup: "graduates", initials: "E", bio: "Research interests to be added.",
-    image: "assets/images/people/generic_person.png", imageAlt: "Illustrative placeholder portrait for Emma"
+    image: "./assets/images/people/generic_person.png", imageAlt: "Illustrative placeholder portrait for Emma"
   },
   {
     name: "It could be you", role: "Undergraduate Student", memberGroup: "undergraduates", initials: "L", bio: "Research interests to be added.",
-    image: "assets/images/people/generic_person.png", imageAlt: "Illustrative placeholder portrait for Lillian"
+    image: "./assets/images/people/generic_person.png", imageAlt: "Illustrative placeholder portrait for Lillian"
   }
 ];
