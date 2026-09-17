@@ -2,6 +2,7 @@
 const publicationPlaceholderPdf = "assets/publications/placeholder-paper.pdf";
 
 window.siteData.publications = [
+  { year: "2026", title: "Nonlinear electron-phonon interactions from first principles", authors: "Z. Dai, F. Giustino", venue: "Physical Reviews B (in production)", link: "https://journals.aps.org/prb/accepted/10.1103/q5sl-wtlp", pdf: "assets/publications/Dai_Giustino_2026_nonlinear_eph.pdf" },
   { year: "2026", title: "Comparison between first-principles supercell calculations of polarons and the ab initio polaron equations", authors: "Z. Dai, D. Kim, J. Lafuente-Bartolome, F. Giustino", venue: "The Journal of Chemical Physics 164, 064102", link: "https://doi.org/10.1063/5.0308039", pdf: "assets/publications/Dai_Giustino_2026_JCP.pdf" },
   { year: "2026", title: "Watching Polarons Form in Real Time", authors: "V. Garcia-Herrero, C. Emeis, Z. Dai, J. Lafuente-Bartolome, F. Giustino, F. Caruso", venue: "arXiv:2601.21810", link: "https://arxiv.org/abs/2601.21810", pdf: "assets/publications/Garcia-Herrero_Dai_Caruso_2026_polaron_dynamics.pdf" },
   { year: "2025", title: "Polarons from first principles", authors: "Z. Dai*, J. Lafuente-Bartolome*, F. Giustino (*Equal contribution)", venue: "arXiv:2512.06176", link: "https://arxiv.org/abs/2512.06176", pdf: "assets/publications/Dai_Lafuente-Bartolome_Giustino_2025_polaron_reviews.pdf" },
