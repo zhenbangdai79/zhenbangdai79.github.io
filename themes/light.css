@@ -505,7 +505,7 @@ p {
   margin: 0 0 1.25rem;
   overflow: hidden;
   border: 1px solid var(--line);
-  background: var(--figure-slate);
+  background: var(--card);
 }
 
 .research-figure img {
@@ -513,12 +513,8 @@ p {
   width: 100%;
   height: 100%;
   aspect-ratio: auto;
-  object-fit: cover;
-}
-
-.research-figure img[src*="quasiparticles"] {
   object-fit: contain;
-  padding: 0.45rem;
+  padding: 0.35rem;
 }
 
 .research-figure figcaption {
