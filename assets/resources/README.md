@@ -1,18 +1,15 @@
 # Adding resources
 
-This is a static website: add files directly to this folder, then add one record to the `resources` list in `../../site-data.js`.
+This is a static website: add files directly to this folder (or a subfolder such as `notes/`), then add a record to `window.siteData.resources` in `../../data/resources.js`:
 
 ```js
 {
+  category: "Notes",
   type: "PDF",
   title: "Title of the research note",
   description: "One-sentence description of the material.",
-  file: "assets/resources/research-note-title.pdf"
+  file: "assets/resources/notes/research-note-title.pdf"
 }
 ```
 
-Use `type: "PPTX"` for a PowerPoint presentation and give files lowercase, hyphen-separated names. For each publication, place the paper PDF in `assets/publications/` and set its `pdf` property in `site-data.js`, for example:
-
-```js
-pdf: "assets/publications/paper-title.pdf"
-```
+Supported categories are `"Notes"`, `"Books"`, and `"Software"`. Use `file` for local downloads (e.g., `type: "PDF"` or `type: "PPTX"`) and `url` for external links. Give local files lowercase, hyphen-separated names.

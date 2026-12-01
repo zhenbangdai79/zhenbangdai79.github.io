@@ -1,10 +1,10 @@
 # Research figures
 
-Replace the starter `.svg` files with your own `.svg`, `.png`, `.jpg`, or `.webp` figures. Then update the matching `figure` entry in `../../site-data.js`:
+Store research figures (`.svg`, `.png`, `.jpg`, or `.webp`) in `assets/images/research/` (or `assets/images/` for general site visuals) and update the matching `figure` entry in `../../data/research.js`:
 
 ```js
 figure: {
-  src: "assets/images/my-figure.webp",
+  src: "assets/images/research/my-figure.webp",
   alt: "What the figure shows",
   caption: "Short context for the figure."
 }

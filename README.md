@@ -7,7 +7,8 @@ A dependency-free static website for the Zhenbang Dai Research Group in the Depa
 - `index.html` — Home page.
 - `news.html`, `research.html`, `people.html`, `publications.html`, `resources.html`, and `openings.html` — Section pages.
 - `site.js` — Shared navigation, page rendering, and interactive behavior.
-- `styles.css` — Site-wide visual styles and responsive layout.
+- `styles.css` — Active site-wide visual styles and responsive layout.
+- `themes/` — Saved template stylesheets (`themes/dark-original.css` and `themes/light.css`) for easy switching or reverting.
 - `data/` — Editable site content, split by section:
   - `site-config.js` — Group name, department, and shared links.
   - `home.js` — Home-page hero content.
@@ -31,6 +32,20 @@ Edit the matching file in `data/`, preserving JavaScript quotation marks, commas
 To add or replace a figure, portrait, PDF, or resource, place it in the appropriate `assets/` subdirectory and update the relevant path in the corresponding `data/` file. Use relative paths such as `assets/images/research/example.png`.
 
 Update the page title and description in the `<head>` section of `index.html` if the site's identity or summary changes.
+
+## Switching templates
+
+The active template lives in `styles.css`, and saved snapshots are stored in `themes/`. To revert to the original dark template at any time, run:
+
+```sh
+cp themes/dark-original.css styles.css
+```
+
+To switch back to the lighter template, run:
+
+```sh
+cp themes/light.css styles.css
+```
 
 ## Preview locally
 

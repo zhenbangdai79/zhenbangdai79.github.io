@@ -72,6 +72,8 @@
   const memberGrids = new Map();
   if (groupMembers) {
     memberGroups.forEach(([key, label]) => {
+      const hasMembers = data.people.some((person) => person.role !== "Principal Investigator" && person.memberGroup === key);
+      if (!hasMembers) return;
       const section = make("section", "member-group");
       section.append(make("h3", "member-group-heading", text(label)));
       const grid = make("div", "group-members-grid");

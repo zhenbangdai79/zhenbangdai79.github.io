@@ -2,37 +2,30 @@
 
 ## Project Structure & Module Organization
 
-This repository is currently an empty project scaffold. Keep the root limited to project configuration and top-level documentation. As the site is implemented, use a predictable layout:
+This repository is a dependency-free static website for the Zhenbang Dai Research Group (Department of Physics, University of Houston), deployed directly via GitHub Pages from `main` with custom domain `dai-group.site` (`CNAME`).
 
-- `src/` for application or site source code.
-- `public/` for files served unchanged, such as icons and static images.
-- `assets/` for source media, styles, and design resources that are processed by the build.
-- `tests/` for automated tests, mirroring paths in `src/` where practical.
-- `docs/` for contributor-facing design notes or deployment instructions.
-
-Do not commit generated build output unless the deployment workflow specifically requires it.
+- Root HTML pages (`index.html`, `news.html`, `research.html`, `people.html`, `publications.html`, `resources.html`, `openings.html`) define page structure and metadata.
+- `site.js` handles shared navigation, header/footer text, and client-side rendering from `window.siteData`.
+- `styles.css` defines the site-wide design tokens, layout, and responsive styles.
+- `data/` holds editable content scripts loaded onto `window.siteData`: `site-config.js`, `home.js`, `news.js`, `research.js`, `people.js`, `publications.js`, `resources.js`, and `openings.js`.
+- `assets/` holds static media served directly by the site (`assets/images/`, `assets/images/people/`, `assets/images/research/`, `assets/publications/`, and `assets/resources/`).
 
 ## Build, Test, and Development Commands
 
-No package manager, build system, or test runner is configured yet. Before adding commands, document the canonical workflow in the project `README.md` and add matching scripts to the selected tool's configuration (for example, `package.json`). A typical JavaScript workflow would expose:
+No package manager or build step is required. To preview the site locally from the repository root:
 
 ```sh
-npm run dev     # start local development server
-npm run build   # create production output
-npm test        # run automated tests
-npm run lint    # check formatting and static analysis
+python3 -m http.server 8000
 ```
 
-Use the repository-defined commands once they exist; do not rely on globally installed tools for repeatable checks.
+Then visit `http://localhost:8000`. Verify edited pages in a browser and confirm that all relative paths to images, PDFs, and resources resolve cleanly before committing.
 
 ## Coding Style & Naming Conventions
 
-Follow the formatter and linter configured for the chosen stack. Use two spaces for JSON, YAML, CSS, and Markdown indentation unless the formatter overrides it. Prefer descriptive, lowercase, hyphen-separated filenames such as `research-highlights.md`; name components and classes according to the language ecosystem's standard conventions. Keep source files focused and avoid unrelated formatting changes in feature commits.
+Use two spaces for HTML, CSS, JavaScript, and Markdown indentation unless an existing block intentionally uses another style. Prefer descriptive, lowercase, hyphen-separated filenames for new pages and assets. Keep edits focused and avoid unrelated formatting changes in content or feature commits.
 
-## Testing Guidelines
-
-Add tests alongside each feature or bug fix once a test framework is selected. Use behavior-focused test names, for example, `shows a fallback message when the profile is unavailable`. Run the full test and lint commands before requesting review. Document any coverage threshold when the test tooling is introduced.
+When adding or replacing files in `assets/`, update the matching relative path in `data/*.js` (for example, `assets/publications/paper.pdf`) and verify the exact filename and extension on disk.
 
 ## Commit & Pull Request Guidelines
 
-There is no Git history yet, so no established commit convention exists. Use short, imperative summaries such as `Add group member profile layout` or `Fix mobile navigation spacing`. Keep commits single-purpose. Pull requests should explain the change, link relevant issues, list validation performed, and include screenshots for visible site changes. Flag configuration, dependency, or deployment changes clearly for reviewers.
+Use short, imperative commit messages such as `Add 2026 PRB publication PDF` or `Update group member profile layout`. Keep commits single-purpose, and do not commit OS metadata files such as `.DS_Store`. When reviewing visible site changes, include a quick verification pass across desktop and mobile viewports.

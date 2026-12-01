@@ -1,0 +1,6 @@
+# macOS Finder and AppleDouble metadata
+.DS_Store
+._*
+
+# Windows Explorer thumbnails
+Thumbs.db
